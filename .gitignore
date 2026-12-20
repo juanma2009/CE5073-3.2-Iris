@@ -1,0 +1,26 @@
+# Entornos y archivos temporales de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Configuración local
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copias de la entrega y capturas locales
+*.zip
+capturas/
+evidencias/
+*.png
+*.jpg
+*.jpeg
+*.webp
